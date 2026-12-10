@@ -1,4 +1,4 @@
-const CACHE_NAME = 'keepics-cache-v2.0';
+const CACHE_NAME = 'keepics-cache-v3.0';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
@@ -17,6 +17,8 @@ const ASSETS_TO_CACHE = [
   '/manifest.json',
   '/styles/card.css',
   '/styles/styles.css',
+  '/styles/christmas.css',
+  '/styles/seasonal-theme.js',
   "/styles/fontstyles/mac's Minecraft.ttf",
   '/styles/fontstyles/Minecraft.ttf',
   '/assets/database/firebase-config.js',
